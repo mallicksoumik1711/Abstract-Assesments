@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "fdc6",
+      "name": "Soumik Mallick",
+      "email": "sgfedwut@algogi.com",
+      "password": "Insure@123"
+    },
+    {
+      "id": "5d21",
+      "name": "test1",
+      "email": "test1@mail.com",
+      "password": "test1"
+    },
+    {
+      "id": "ca79",
+      "name": "clara saint",
+      "email": "jayant@algogi.com",
+      "password": "Insure@123"
+    }
+  ]
+}
